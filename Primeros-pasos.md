@@ -1,5 +1,3 @@
-# Primeros pasos
-
 ## Requisitos
 
 - Windows 10/11 de 64 bits.
