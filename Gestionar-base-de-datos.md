@@ -1,5 +1,3 @@
-# Gestionar tu base de datos
-
 VideoGameLibraryLocal guarda tu colección en un único archivo **SQLite (`.db`)** en tu propio equipo. No hay ningún servidor ni cuenta externa: el archivo es tuyo por completo, y también la responsabilidad de conservarlo (copias de seguridad, no perderlo si formateas el PC, etc.).
 
 ## Elegir o crear el archivo
