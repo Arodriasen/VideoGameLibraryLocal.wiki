@@ -1,5 +1,3 @@
-# Wiki de VideoGameLibraryLocal
-
 **VideoGameLibraryLocal** es una aplicación de escritorio para Windows que permite catalogar tu colección personal de videojuegos escaneando el código de barras (UPC/EAN) de la caja. Busca automáticamente título, plataforma, género, año y portada, y guarda todo en una base de datos **local (SQLite)** en tu propio equipo — sin cuentas ni servidores externos.
 
 > ¿Buscas la versión con la colección en la nube (para acceder desde varios dispositivos, incluido móvil)? Está en [VideoGameLibrary](https://github.com/Arodriasen/VideoGameLibrary).
